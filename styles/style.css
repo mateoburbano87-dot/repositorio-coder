@@ -1,0 +1,1382 @@
+/* Reset de margenes y paddings */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    font-size: 62.5%;
+    /* 1rem = 10px */
+    box-sizing: border-box;
+    /* Incluir padding y border en el tamaño total */
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: inherit;
+    /* Inherit el box-sizing de html */
+}
+
+:root {
+    --primario: #2C3E50;
+    --secundario: #18BC9C;
+    --fondo: rgba(179, 150, 133, 0.548);
+    --texto: white;
+    --fondo-titulos: rgb(149, 152, 153);
+    --fondo-bg: rgb(80, 26, 26);
+    --fondo-bg2: darkred;
+    --fondo-subtitulo: rgb(105, 34, 5);
+    --fondo-subtitulo2: rgb(77, 42, 28);
+    --fondo-tabla: rgb(50, 20, 20);
+    --apodo: rgb(22, 20, 20);
+
+    /* ========== PALETA PRINCIPAL - AZUL NOCHE ========== */
+    --color-night-50: #0a0a1a;
+    --color-night-100: #0f0f23;
+    --color-night-200: #1a1a2e;
+    --color-night-300: #16213e;
+    --color-night-400: #0f3460;
+    --color-night-500: #1e4b7a;
+    --color-night-600: #2a5a8a;
+
+    /* ========== COLORES ACENTO - TONOS NOCTURNOS ========== */
+    --color-accent-100: #1e3a5f;
+    --color-accent-200: #2d4a7a;
+    --color-accent-300: #3b5b95;
+    --color-accent-400: #4a6cb0;
+    --color-accent-500: #5a7dcb;
+    --color-accent-600: #6b8ed6;
+    --color-accent-700: #7c9fe1;
+
+    /* ========== COLORES NEUTROS ADAPTADOS ========== */
+    --color-gray-50: #f8fafc;
+    --color-gray-100: #f1f5f9;
+    --color-gray-200: #e2e8f0;
+    --color-gray-300: #cbd5e1;
+    --color-gray-400: #94a3b8;
+    --color-gray-500: #64748b;
+    --color-gray-600: #475569;
+    --color-gray-700: #334155;
+
+    /* ========== FONDOS PRINCIPALES ========== */
+    --bg-primary: linear-gradient(135deg,
+            var(--color-night-100) 0%,
+            var(--color-night-200) 25%,
+            var(--color-night-300) 50%,
+            var(--color-night-200) 75%,
+            var(--color-night-100) 100%);
+
+    --bg-secondary: linear-gradient(135deg,
+            var(--color-night-200) 0%,
+            var(--color-night-300) 100%);
+
+    --bg-card: rgba(26, 26, 46, 0.85);
+    --bg-overlay: rgba(15, 23, 42, 0.9);
+    --bg-glass: rgba(30, 41, 59, 0.25);
+
+    /* ========== COLORES PARA TEXTO ========== */
+    --text-primary: var(--color-gray-100);
+    --text-secondary: var(--color-gray-200);
+    --text-muted: var(--color-gray-300);
+    --text-accent: var(--color-accent-600);
+    --text-danger: #f87171;
+    --text-warning: #fbbf24;
+    --text-success: #34d399;
+
+    /* ========== FONDOS PARA TÍTULOS ========== */
+
+    /* Título H1 - Principal con fondo estelar */
+    --h1-color: var(--color-gray-50);
+    --h1-bg: linear-gradient(135deg,
+            rgba(30, 58, 95, 0.8) 0%,
+            rgba(45, 74, 122, 0.7) 50%,
+            rgba(59, 91, 149, 0.6) 100%);
+    --h1-border: 2px solid var(--color-accent-500);
+    --h1-glow: 0 0 25px rgba(90, 125, 203, 0.4);
+    --h1-text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+
+    /* Título H2 - Secundario con fondo profundo */
+    --h2-color: var(--color-accent-600);
+    --h2-bg: linear-gradient(135deg,
+            rgba(26, 26, 46, 0.9) 0%,
+            rgba(45, 74, 122, 0.5) 100%);
+    --h2-border: 2px solid var(--color-accent-400);
+    --h2-glow: 0 0 15px rgba(74, 108, 176, 0.3);
+    --h2-text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+
+    /* Título H3 - Con fondo de acento */
+    --h3-color: var(--color-accent-500);
+    --h3-bg: rgba(45, 74, 122, 0.6);
+    --h3-border: 1px solid var(--color-accent-300);
+    --h3-glow: 0 0 10px rgba(59, 91, 149, 0.2);
+    --h3-text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.6);
+
+    /* Título H4 - Fondo sutil */
+    --h4-color: var(--color-gray-200);
+    --h4-bg: rgba(30, 41, 59, 0.7);
+    --h4-border: 1px solid var(--color-accent-200);
+    --h4-text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+
+    /* Título H5 - Fondo muy sutil */
+    --h5-color: var(--color-gray-300);
+    --h5-bg: rgba(26, 26, 46, 0.5);
+    --h5-border: 1px solid var(--color-night-400);
+
+    /* Título H6 - Mínimo fondo */
+    --h6-color: var(--color-gray-400);
+    --h6-bg: rgba(15, 23, 42, 0.3);
+    --h6-border: 1px solid var(--color-night-300);
+
+    /* ========== COLORES PARA TABLAS ========== */
+    --table-bg: var(--bg-card);
+    --table-header-bg: linear-gradient(135deg,
+            var(--color-accent-200),
+            var(--color-accent-300));
+    --table-header-color: var(--color-gray-100);
+    --table-header-border: 2px solid var(--color-accent-400);
+
+    --table-row-even: rgba(45, 74, 122, 0.3);
+    --table-row-odd: rgba(26, 26, 46, 0.5);
+    --table-row-hover: rgba(90, 125, 203, 0.2);
+
+    --table-border: 1px solid var(--color-night-400);
+    --table-cell-border: 1px solid rgba(74, 108, 176, 0.2);
+    --table-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+
+    /* ========== COLORES PARA IMÁGENES ========== */
+    --image-border: 2px solid var(--color-accent-300);
+    --image-shadow: 0 8px 25px rgba(30, 58, 95, 0.4);
+    --image-caption-bg: var(--bg-overlay);
+    --image-caption-color: var(--color-gray-200);
+    --image-overlay: linear-gradient(45deg,
+            rgba(45, 74, 122, 0.2) 0%,
+            rgba(30, 58, 95, 0.1) 100%);
+
+    /* ========== COLORES PARA BOTONES ========== */
+    --btn-primary-bg: linear-gradient(135deg,
+            var(--color-accent-400),
+            var(--color-accent-500));
+    --btn-primary-text: var(--color-gray-50);
+    --btn-primary-hover: linear-gradient(135deg,
+            var(--color-accent-500),
+            var(--color-accent-600));
+
+    --btn-secondary-bg: var(--color-night-300);
+    --btn-secondary-text: var(--color-gray-200);
+    --btn-secondary-hover: var(--color-night-400);
+
+    /* ========== COLORES PARA NAVEGACIÓN ========== */
+    --nav-bg: var(--bg-secondary);
+    --nav-text: var(--color-gray-200);
+    --nav-hover: var(--color-accent-500);
+    --nav-active: var(--color-accent-600);
+    --nav-border: 1px solid var(--color-night-400);
+
+    /* ========== COLORES PARA EFECTOS ========== */
+    --shadow-color: rgba(10, 10, 26, 0.8);
+    --shadow-accent: rgba(45, 74, 122, 0.4);
+    --glow-primary: rgba(90, 125, 203, 0.3);
+    --glow-accent: rgba(74, 108, 176, 0.4);
+
+    --hover-primary: rgba(90, 125, 203, 0.15);
+    --hover-accent: rgba(74, 108, 176, 0.2);
+    --focus-glow: rgba(90, 125, 203, 0.4);
+
+    /* ========== COLORES PARA ESTADOS ========== */
+    --state-success: rgba(52, 211, 153, 0.2);
+    --state-warning: rgba(251, 191, 36, 0.2);
+    --state-error: rgba(248, 113, 113, 0.2);
+    --state-info: rgba(59, 130, 246, 0.2);
+
+    /* ========== COLORES PARA FOOTER ========== */
+    --footer-bg: linear-gradient(135deg,
+            var(--color-night-100) 0%,
+            var(--color-night-200) 100%);
+    --footer-text: var(--color-gray-300);
+    --footer-accent: var(--color-accent-500);
+}
+
+/*Estilos de Inicio de pagina*/
+
+body {
+    background:
+        linear-gradient(135deg,
+            #0c0c1d 0%,
+            #1d1d3d 25%,
+            #2d2d5c 50%,
+            #1d1d3d 75%,
+            #0c0c1d 100%);
+    background-attachment: fixed;
+    min-height: 100vh;
+    color: var(--text-primary);
+}
+
+.titulo-web {
+    font-family: "Limelight", sans-serif;
+    text-align: center;
+    font-size: 3rem;
+    margin: 2rem auto;
+    padding: 2rem 4rem;
+    max-width: 120rem;
+    color: var(--h1-color);
+    background-color: var(--h1-bg);
+    border: var(--h1-border);
+    border-radius: 2rem;
+    box-shadow: var(--h1-glow);
+}
+
+/*Estilos de Navegacion*/
+
+.nav-bg {
+    background-color: var(--nav-bg);
+    padding: 1rem auto;
+    position: sticky; 
+    top: 0; /* Se mantiene en la parte superior al hacer scroll */
+    z-index: 1000; /* Asegura que esté por encima de otros elementos */
+}
+
+.navegacion {
+    display: flex;
+    justify-content: space-between;
+    /* Separa logo y menú */
+    align-items: center;
+    /* Centra verticalmente */
+    padding: 1rem 2rem;
+    max-width: 140rem;
+    margin: 0 auto;
+    background: var(--nav-bg);
+    box-shadow: 0 4px 15px var(--shadow-color);
+    border-radius: 2rem;
+}
+
+.nav-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-grow: 1;
+    font-family: "Henny Penny", system-ui;
+    font-size: 1.8rem;
+}
+
+.navegacion a {
+    color: var(--nav-text);
+    padding: 1rem 2rem;
+    text-decoration: none;
+    transition: background-color 0.3s, color 0.3s;
+    flex: 1;
+    /* Ocupan el mismo espacio disponible */
+}
+
+.navbar-toggler-icon {
+    filter: invert(1) sepia(1) saturate(5) hue-rotate(180deg);
+    /* Cambia el color del icono */
+}
+
+.navbar-nav {
+    display: flex;
+    flex-wrap: wrap;
+    /* Se ajusta en pantallas pequeñas */
+    gap: clamp(2rem, 4vw, 6rem);
+    /* Gap responsivo */
+    list-style: none;
+    /* Elimina bullets */
+}
+
+.navegacion a:hover {
+    color: var(--nav-hover);
+    background-color: var(--hover-primary);
+    border-radius: 0.5rem;
+}
+
+.icon-nav {
+    width: 2.5rem;
+    height: 2.5rem;
+    vertical-align: middle;
+    margin-right: 0.5rem;
+    color: var(--nav-text);
+}
+
+/*Estilos Pagina de Inicio*/
+
+.p-intro {
+    font-family: "Grenze Gotisch", serif;
+    font-size: 1.8rem;
+    text-align: center;
+    margin: 2rem auto;
+    padding: 2rem;
+    max-width: 140rem;
+    color: var(--text-secondary);
+    background-color: var(--bg-card);
+    border-radius: 1rem;
+    box-shadow: 0 4px 15px var(--shadow-accent);
+    border-left: white 5px solid;
+}
+
+.subtitulo-home {
+
+    font-family: "Aladin", system-ui;
+    font-size: 2.5rem;
+    text-align: center;
+    margin: 2rem auto;
+    padding: 1.5rem 3rem;
+    max-width: 120rem;
+    color: var(--h2-color);
+    background-color: var(--h2-bg);
+    border: var(--h2-border);
+    border-radius: 1.5rem;
+    box-shadow: var(--h2-glow);
+}
+
+.p-inicio {
+    font-family: "Grenze Gotisch", serif;
+    font-size: 1.6rem;
+    text-align: justify;
+    margin: 2rem auto;
+    padding: 2rem;
+    max-width: 100rem;
+    color: var(--text-secondary);
+    background-color: var(--bg-card);
+    border-radius: 1rem;
+    box-shadow: 0 4px 15px var(--shadow-accent);
+    border-left: white 5px solid;
+}
+
+/*Estilos grid caracteristicas*/
+
+.titulo-caracteristica {
+    font-family: "Aladin", system-ui;
+    font-size: 2.5rem;
+    text-align: center;
+    margin: 2rem auto;
+    padding: 1.5rem 3rem;
+    max-width: 60rem;
+    color: var(--h2-color);
+    background-color: var(--h2-bg);
+    border: var(--h2-border);
+    border-radius: 1.5rem;
+    box-shadow: var(--h2-glow);
+    border-bottom: 5px solid var(--h2-border);
+    grid-column: 1 / 3;
+}
+
+.grid-caracteristicas {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: repeat(3, auto);
+    gap: 2rem;
+    max-width: 120rem;
+    margin: 2rem auto;
+}
+
+.grid-perfil {
+    background-color: var(--bg-card);
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 4px 15px var(--shadow-accent);
+    border-right: white 5px solid;
+}
+
+.grid-metodos {
+    background-color: var(--bg-card);
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 4px 15px var(--shadow-accent);
+    border-right: white 5px solid;
+}
+
+.grid-seleccion {
+    background-color: var(--bg-card);
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 4px 15px var(--shadow-accent);
+    border-right: white 5px solid;
+}
+
+.grid-motivaciones {
+    background-color: var(--bg-card);
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 4px 15px var(--shadow-accent);
+    border-right: white 5px solid;
+}
+
+.p-grid {
+    font-family: "Grenze Gotisch", serif;
+    font-size: 1.6rem;
+    text-align: justify;
+    margin: 1rem auto;
+    color: var(--text-secondary);
+}
+
+.icon-sub {
+    width: 3rem;
+    height: 3rem;
+    color: var(--h3-color);
+    margin-right: 1rem;
+    vertical-align: middle;
+}
+
+.subtitulo-caracteristica {
+    font-family: "Gloria Hallelujah", cursive;
+    font-size: 2rem;
+    color: var(--h3-color);
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+
+}
+
+/*Estilos pagina Lista Asesinos*/
+
+.titulo-web2 {
+    font-family: "Limelight", sans-serif;
+    text-align: center;
+    font-size: 3rem;
+    margin: 2rem auto;
+    padding: 2rem 4rem;
+    max-width: 120rem;
+    color: var(--h1-color);
+    background-color: var(--h1-bg);
+    border: var(--h1-border);
+    border-radius: 2rem;
+    box-shadow: var(--h1-glow);
+}
+
+.p2 {
+    font-family: "Grenze Gotisch", serif;
+    font-size: 2rem;
+    line-height: 1.5;
+    margin: 2rem;
+    text-align: justify;
+}
+
+.titulo-tabla {
+    font-family: "Aladin", system-ui;
+    font-size: 3rem;
+    text-align: center;
+    margin: 2rem auto;
+    background-color: var(--h2-bg);
+    color: var(--h2-color);
+    border: var(--h2-border);
+    border-radius: 2rem;
+    padding: 1rem 2rem;
+    box-shadow: var(--h2-glow);
+    max-width: 50rem;
+}
+
+table {
+    max-width: 120rem; /* Ancho máximo de la tabla */
+    margin: 2rem auto; /* Centrar la tabla */
+    border-radius: 1.5rem; 
+    overflow: hidden; /* Para que los bordes redondeados funcionen */
+    box-shadow: var(--table-shadow);
+    background-color: var(--table-bg);
+    border: var(--table-border);
+}
+
+thead {
+    background: linear-gradient(135deg, #1a1a2e, #2d4a7a);
+}
+
+th {
+    font-family: "Grenze Gotisch", serif;
+    font-size: 2rem;
+    font-weight: 700;
+    text-align: center;
+    padding: 1rem;
+    border-bottom: var(--table-header-border);
+    background-color: var(--table-header-bg);
+    color: var(--table-header-color);
+}
+
+td {
+    font-family: "Grenze Gotisch", serif;
+    font-size: 1.9rem;
+    text-align: center;
+    padding: 1rem;
+    border-bottom: var(--table-cell-border);/* Línea inferior para separar filas */
+    background-color: var(--table-cell-bg);/* Fondo de las celdas */
+    color: var(--table-cell-color);/* Color del texto */
+}
+
+tbody tr:hover {
+    background: rgba(90, 125, 203, 0.1);
+}
+
+/*Estilos pagina Comparacion Asesinos*/
+
+.titulo-web3 {
+    font-family: "Limelight", sans-serif;
+    text-align: center;
+    font-size: 3rem;
+    margin: 2rem auto;
+    padding: 2rem 4rem;
+    max-width: 120rem;
+    color: var(--h1-color);
+    background-color: var(--h1-bg);
+    border: var(--h1-border);
+    border-radius: 2rem;
+    box-shadow: var(--h1-glow);
+}
+
+
+.p3 {
+    font-family: "Grenze Gotisch", serif;
+    font-size: 1.6rem;
+    text-align: justify;
+    margin: 2rem auto;
+    padding: 2rem;
+    max-width: 140rem;
+    color: var(--text-secondary);
+    background-color: var(--bg-card);
+    border-radius: 1rem;
+    box-shadow: 0 4px 15px var(--shadow-accent);
+    border-left: white 5px solid;
+}
+
+.titulo-analisis {
+    font-family: "Aladin", system-ui;
+    font-size: 3rem;
+    text-align: center;
+    margin: 2rem auto;
+    background-color: var(--h2-bg);
+    color: var(--h2-color);
+    border: var(--h2-border);
+    border-radius: 2rem;
+    padding: 1rem 2rem;
+    box-shadow: var(--h2-glow);
+    max-width: 50rem;
+}
+
+.subtitulo-comparacion {
+    font-family: "Gloria Hallelujah", cursive;
+    font-size: 2rem;
+    color: var(--h4-color);
+    margin-bottom: 3rem;
+    margin-left: 4rem;
+    background-color: var(--h4-bg);
+    border: var(--h4-border);
+    border-radius: 1rem;
+    padding: 2rem;
+    box-shadow: var(--h4-glow);
+    max-width: 60rem;
+
+}
+
+/*Estilos pagina Detalles Asesinos*/
+
+.titulo-web4 {
+    font-family: "Limelight", sans-serif;
+    text-align: center;
+    font-size: 3rem;
+    margin: 2rem auto;
+    padding: 2rem 4rem;
+    max-width: 120rem;
+    color: var(--h1-color);
+    background-color: var(--h1-bg);
+    border: var(--h1-border);
+    border-radius: 2rem;
+    box-shadow: var(--h1-glow);
+}
+
+.p4 {
+    font-family: "Grenze Gotisch", serif;
+    font-size: 2rem;
+    text-align: justify;
+    align-content: space-around;
+    margin: 2rem auto;
+    padding: 2rem;
+    width: 40rem; /* Ancho fijo para mejor legibilidad */
+    height: auto; /* Altura automática */
+    color: var(--text-secondary);
+    background-color: var(--bg-card);
+    border-radius: 1rem;
+    box-shadow: 0 4px 15px var(--shadow-accent);
+    border-right: white 5px solid;
+}
+
+.p4-grid {
+    font-family: "Grenze Gotisch", serif;
+    font-size: 2rem;
+    line-height: 1.5;
+    margin: 2rem;
+    padding: 2rem;
+    text-align: justify;
+    grid-column: 1/3;
+    background-color: var(--bg-card);
+    border-radius: 1rem;
+    box-shadow: 0 4px 15px var(--shadow-accent);
+    border-right: white 5px solid;
+}
+
+
+
+img {
+    display: flex;
+    margin: 1rem auto;
+    border-radius: 2rem;
+    background-color: var(--bg-card);
+    border: var(--image-border);
+    box-shadow: var(--image-shadow);
+}
+
+.subtitulo {
+    font-family: "Aladin", system-ui;
+    font-size: 4rem;
+    text-align: center;
+    margin: 2rem auto;
+    background-color: var(--h2-bg);
+    color: var(--h2-color);
+    border: var(--h2-border);
+    border-radius: 2rem;
+    padding: 1rem 2rem;
+    box-shadow: var(--h2-glow);
+    max-width: 50rem;
+}
+
+.descripcion-img {
+    font-family: "Grenze Gotisch", serif;
+    font-size: 1.9rem;
+    text-align: center;
+    background-color: var(--bg-card);
+    margin: 0 auto;
+    border-radius: 2rem;
+    grid-row: 1/2;
+    padding: 1rem;
+    max-width: 40rem;
+    border-bottom: white 5px solid;
+}
+
+.apodo {
+    font-size: 4rem;
+    color: var(--color-gray-500);
+}
+
+.subtitulo-grid {
+    font-family: "Gloria Hallelujah", cursive;
+    font-size: 2.5rem;
+    background-color: var(--h4-bg);
+    color: var(--h4-color);
+    border: var(--h4-border);
+    border-radius: 2rem;
+    width: 40rem;
+    margin: 2rem auto;
+    padding: 2rem;
+    text-align: center;
+    align-self: center;
+    grid-column: 1/3;
+    align-content: center;
+}
+
+.bundy-container {
+    display: grid;
+    grid-template-columns: 50rem 50rem;
+    grid-template-rows: 10rem 50rem 7rem;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+.grid-titulo-bundy {
+    grid-column: 1 / 3;
+    font-size: 4rem;
+}
+
+
+.gein-container {
+    display: grid;
+    grid-template-columns: 50rem 50rem;
+    grid-template-rows: 15rem 50rem 7rem;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+.grid-titulo-gein {
+    grid-column: 1 / 3;
+    font-size: 4rem;
+}
+
+.dahmer-container {
+    display: grid;
+    grid-template-columns: 50rem 50rem;
+    grid-template-rows: 15rem 50rem 7rem;
+    margin: 0 25rem;
+    justify-content: center;
+}
+
+.grid-titulo-dahmer {
+    grid-column: 1 / 3;
+    font-size: 4rem;
+}
+
+.gacy-container {
+    display: grid;
+    grid-template-columns: 55rem 50rem;
+    grid-template-rows: 15rem 50rem 7rem;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+.grid-titulo-gacy {
+    grid-column: 1 / 3;
+    font-size: 4rem;
+}
+
+.jack-container {
+    display: grid;
+    grid-template-columns: 60rem 50rem;
+    grid-template-rows: 15rem 50rem 7rem;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+.grid-titulo-jack {
+    grid-column: 1 / 3;
+    font-size: 4rem;
+}
+
+
+/*Estilos Sobre la Web*/
+
+.titulo-web5 {
+    font-family: "Limelight", sans-serif;
+    text-align: center;
+    font-size: 3rem;
+    margin: 2rem auto;
+    padding: 2rem 4rem;
+    max-width: 120rem;
+    color: var(--h1-color);
+    background-color: var(--h1-bg);
+    border: var(--h1-border);
+    border-radius: 2rem;
+    box-shadow: var(--h1-glow);
+}
+
+.subtitulo-sobre {
+    font-family: "Aladin", system-ui;
+    font-size: 2.5rem;
+    text-align: center;
+    margin: 2rem auto;
+    padding: 1.5rem 3rem;
+    max-width: 120rem;
+    color: var(--h2-color);
+    background-color: var(--h2-bg);
+    border: var(--h2-border);
+    border-radius: 1.5rem;
+    box-shadow: var(--h2-glow);
+}
+
+.p5 {
+    font-family: "Grenze Gotisch", serif;
+    font-size: 1.6rem;
+    text-align: justify;
+    margin: 2rem auto;
+    padding: 2rem;
+    max-width: 140rem;
+    color: var(--text-secondary);
+    background-color: var(--bg-card);
+    border-radius: 1rem;
+    box-shadow: 0 4px 15px var(--shadow-accent);
+    border-left: white 5px solid;
+}
+
+.p5::before {
+    /* Icono de información antes del párrafo */
+    content: "ℹ️ ";
+    font-size: 2rem;
+    margin-right: 0.5rem;
+}
+
+.subtitulo2 {
+    font-family: "Gloria Hallelujah", cursive;
+    font-size: 2rem;
+    color: var(--h4-color);
+    background-color: var(--h4-bg);
+    border: var(--h4-border);
+    border-radius: 1rem;
+    padding: 2rem;
+    max-width: 60rem;
+    margin: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+/*Estilos Footer*/
+
+footer {
+    font-family: "Limelight", sans-serif;
+    font-size: 1.6rem;
+    background: var(--footer-bg);
+    color: var(--footer-text);
+    padding: 2rem 0;
+    text-align: center;
+    box-shadow: 0 -4px 15px var(--shadow-color);
+    margin-top: 4rem;
+    max-width: 140rem;
+    margin: 2rem auto;
+    border-radius: 2rem;
+    border-bottom: white 5px solid;
+}
+
+/*Media Queries*/
+
+/* === CELULARES (hasta 768px) === */
+@media (max-width: 768px) {
+    
+    /* Ajustes generales */
+    html {
+        font-size: 55%;
+    }
+    
+    /* Títulos principales */
+    .titulo-web,
+    .titulo-web2,
+    .titulo-web3,
+    .titulo-web4,
+    .titulo-web5 {
+        font-size: 2.2rem;
+        padding: 1.5rem 2rem;
+        margin: 1rem auto;
+        max-width: 95%;
+    }
+    
+    /* Navegación */
+    .navegacion {
+        padding: 0.5rem 1rem;
+        margin: 0 1rem;
+    }
+    
+    .nav-link {
+        font-size: 1.6rem;
+        padding: 0.8rem 1rem;
+    }
+    
+    .navbar-nav {
+        gap: 1rem;
+    }
+    
+    /* Contenido principal */
+    .p-intro,
+    .p-inicio,
+    .p2,
+    .p3,
+    .p4,
+    .p5 {
+        font-size: 1.4rem;
+        padding: 1.5rem;
+        margin: 1rem auto;
+        max-width: 95%;
+    }
+    
+    /* Grid de características en inicio */
+    .grid-caracteristicas {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        margin: 1rem auto;
+        padding: 0 1rem;
+    }
+    
+    .titulo-caracteristica {
+        font-size: 2rem;
+        padding: 1rem 2rem;
+        margin: 1rem auto;
+        max-width: 95%;
+    }
+    
+    .subtitulo-caracteristica {
+        font-size: 1.8rem;
+        flex-direction: column;
+        text-align: center;
+        gap: 1rem;
+    }
+    
+    .icon-sub {
+        width: 2.5rem;
+        height: 2.5rem;
+    }
+    
+    /* Tablas */
+    table {
+        font-size: 1.2rem;
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+        margin: 1rem;
+        max-width: 95%;
+    }
+    
+    th, td {
+        font-size: 1.4rem;
+        padding: 0.8rem;
+        min-width: 120px;
+    }
+    
+    .titulo-tabla,
+    .titulo-analisis {
+        font-size: 2.2rem;
+        padding: 1rem 1.5rem;
+        margin: 1rem auto;
+        max-width: 95%;
+    }
+    
+    /* Página de detalles - Asesinos */
+    .bundy-container,
+    .gein-container,
+    .dahmer-container,
+    .gacy-container,
+    .jack-container {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        justify-content: center;
+        margin: 0 auto;
+        padding: 0 1rem;
+        gap: 1rem;
+    }
+    
+    .grid-titulo-bundy,
+    .grid-titulo-gein,
+    .grid-titulo-dahmer,
+    .grid-titulo-gacy,
+    .grid-titulo-jack {
+        font-size: 2.5rem;
+        grid-column: 1;
+        text-align: center;
+        padding: 1rem 2rem;
+    }
+    
+    .apodo {
+        font-size: 2rem;
+        display: block;
+        margin-top: 0.5rem;
+    }
+    
+    .subtitulo-grid {
+        font-size: 2rem;
+        grid-column: 1;
+        width: 100%;
+        margin: 1rem auto;
+        padding: 1rem;
+        text-align: center;
+    }
+    
+    .p4 {
+        width: 100%;
+        max-width: 100%;
+        margin: 1rem auto;
+        font-size: 1.6rem;
+    }
+    
+    .p4-grid {
+        font-size: 1.6rem;
+        grid-column: 1;
+        margin: 1rem;
+        padding: 1.5rem;
+    }
+    
+    .descripcion-img {
+        font-size: 1.6rem;
+        max-width: 100%;
+        margin: 1rem auto;
+        padding: 1rem;
+    }
+    
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+    
+    /* Comparación página */
+    .subtitulo-comparacion {
+        font-size: 1.8rem;
+        margin: 1rem auto;
+        padding: 1.5rem;
+        max-width: 95%;
+        text-align: center;
+    }
+    
+    /* Sobre la web */
+    .subtitulo2 {
+        font-size: 1.8rem;
+        margin: 1rem auto;
+        padding: 1.5rem;
+        max-width: 95%;
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    /* Footer */
+    footer {
+        font-size: 1.4rem;
+        padding: 1.5rem;
+        margin: 1rem auto;
+        max-width: 95%;
+    }
+}
+
+/* === TABLETS (769px a 1024px) === */
+@media (min-width: 769px) and (max-width: 1024px) {
+    
+    /* Ajustes generales para tablets */
+    html {
+        font-size: 58%;
+    }
+    
+    /* Títulos principales */
+    .titulo-web,
+    .titulo-web2,
+    .titulo-web3,
+    .titulo-web4,
+    .titulo-web5 {
+        font-size: 2.8rem;
+        padding: 2rem 3rem;
+        margin: 1.5rem auto;
+        max-width: 90%;
+    }
+    
+    /* Navegación */
+    .navegacion {
+        padding: 1rem 2rem;
+        margin: 0 2rem;
+    }
+    
+    .nav-link {
+        font-size: 1.7rem;
+    }
+    
+    /* Contenido principal */
+    .p-intro,
+    .p-inicio,
+    .p2,
+    .p3,
+    .p4,
+    .p5 {
+        font-size: 1.6rem;
+        padding: 2rem;
+        margin: 1.5rem auto;
+        max-width: 90%;
+    }
+    
+    /* Grid de características en inicio */
+    .grid-caracteristicas {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        margin: 2rem auto;
+        padding: 0 2rem;
+        max-width: 90%;
+    }
+    
+    .titulo-caracteristica {
+        font-size: 2.4rem;
+        padding: 1.5rem 3rem;
+    }
+    
+    .subtitulo-caracteristica {
+        font-size: 2rem;
+    }
+    
+    /* Tablas */
+    table {
+        font-size: 1.4rem;
+        margin: 2rem auto;
+        max-width: 95%;
+    }
+    
+    th, td {
+        font-size: 1.6rem;
+        padding: 1.2rem;
+    }
+    
+    .titulo-tabla,
+    .titulo-analisis {
+        font-size: 2.6rem;
+        padding: 1.5rem 2rem;
+    }
+    
+    /* Página de detalles */
+    .bundy-container,
+    .gein-container,
+    .dahmer-container,
+    .gacy-container,
+    .jack-container {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        margin: 2rem auto;
+        padding: 0 2rem;
+        gap: 2rem;
+        max-width: 90%;
+    }
+    
+    .grid-titulo-bundy,
+    .grid-titulo-gein,
+    .grid-titulo-dahmer,
+    .grid-titulo-gacy,
+    .grid-titulo-jack {
+        font-size: 3.2rem;
+        grid-column: 1;
+    }
+    
+    .apodo {
+        font-size: 2.8rem;
+    }
+    
+    .subtitulo-grid {
+        font-size: 2.4rem;
+        grid-column: 1;
+        width: 100%;
+    }
+    
+    .p4 {
+        width: 100%;
+        font-size: 1.7rem;
+    }
+    
+    .p4-grid {
+        font-size: 1.8rem;
+        grid-column: 1;
+    }
+    
+    /* Comparación */
+    .subtitulo-comparacion,
+    .subtitulo2 {
+        font-size: 2rem;
+        margin: 1.5rem auto;
+        max-width: 90%;
+    }
+    
+    /* Footer */
+    footer {
+        font-size: 1.6rem;
+        padding: 2rem;
+        margin: 2rem auto;
+        max-width: 90%;
+    }
+}
+
+/* === COMPUTADORES MEDIANOS (1025px a 1440px) === */
+@media (min-width: 1025px) and (max-width: 1440px) {
+    
+    /* Ajustes para computadores medianos */
+    html {
+        font-size: 60%;
+    }
+
+    .navegacion {
+        width: 120rem;
+    }
+
+    .navegacion a{
+        font-size: 1.4rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-grow: 1;
+    }
+
+    .p-intro,
+    .p-inicio,
+    .p2,
+    .p3,
+    .p4,
+    .p5,
+    .grid-caracteristicas,
+    table,
+    footer {
+        max-width: 140rem;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    
+    /* Grid de características en 2 columnas */
+    .grid-caracteristicas {
+        grid-template-columns: 1fr 1fr;
+        gap: 2.5rem;
+    }
+    
+    /* Página de detalles - Layout de 2 columnas */
+    .bundy-container,
+    .gein-container,
+    .dahmer-container,
+    .gacy-container,
+    .jack-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 3rem;
+        max-width: 110rem;
+    }
+    
+    .grid-titulo-bundy,
+    .grid-titulo-gein,
+    .grid-titulo-dahmer,
+    .grid-titulo-gacy,
+    .grid-titulo-jack {
+        grid-column: 1 / 3;
+    }
+    
+    .subtitulo-grid {
+        grid-column: 1 / 3;
+    }
+    
+    .p4-grid {
+        grid-column: 1 / 3;
+    }
+}
+
+/* === PANTALLAS GRANDES (más de 1440px) === */
+@media (min-width: 1441px) {
+    
+    /* Ajustes para pantallas grandes */
+    html {
+        font-size: 62.5%;
+    }
+    
+    /* Contenedores principales */
+    .navegacion,
+    .p-intro,
+    .p-inicio,
+    .p2,
+    .p3,
+    .p4,
+    .p5,
+    .grid-caracteristicas,
+    table,
+    footer {
+        max-width: 140rem;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    
+    /* Títulos principales */
+    .titulo-web,
+    .titulo-web2,
+    .titulo-web3,
+    .titulo-web4,
+    .titulo-web5 {
+        font-size: 3.5rem;
+        padding: 2.5rem 5rem;
+    }
+    
+    /* Mejorar legibilidad en pantallas grandes */
+    .p-intro,
+    .p-inicio,
+    .p2,
+    .p3,
+    .p4,
+    .p5,
+    .p-grid {
+        line-height: 1.8;
+        font-size: 1.8rem;
+        max-width: 120rem;
+    }
+    
+    /* Grid de características */
+    .grid-caracteristicas {
+        gap: 3rem;
+        max-width: 120rem;
+    }
+    
+    /* Tablas */
+    th, td {
+        font-size: 2rem;
+        padding: 1.5rem;
+    }
+    
+    /* Página de detalles */
+    .bundy-container,
+    .gein-container,
+    .dahmer-container,
+    .gacy-container,
+    .jack-container {
+        margin: 3rem auto;
+        max-width: 130rem;
+    }
+    
+    .grid-titulo-bundy,
+    .grid-titulo-gein,
+    .grid-titulo-dahmer,
+    .grid-titulo-gacy,
+    .grid-titulo-jack {
+        font-size: 4rem;
+    }
+    
+    
+    /* Mejorar espaciado general */
+    .subtitulo-home,
+    .subtitulo-sobre,
+    .titulo-caracteristica,
+    .titulo-tabla,
+    .titulo-analisis,
+    .subtitulo {
+        margin: 2rem auto;
+        padding: 1rem 4rem;
+    }
+}
+
+/* === AJUSTES ESPECÍFICOS PARA TABLAS EN MÓVIL === */
+@media (max-width: 768px) {
+    .lista-asesinos {
+        overflow-x: auto;
+    }
+    
+    table {
+        min-width: 600px; /* Ancho mínimo para mantener legibilidad */
+    }
+    
+    /* Mejorar visualización de tablas en móvil */
+    thead th {
+        position: sticky;
+        left: 0;
+        background: var(--table-header-bg);
+        z-index: 1;
+    }
+}
+
+/* === AJUSTES PARA NAVEGACIÓN EN MÓVIL === */
+@media (max-width: 768px) {
+    .navbar-collapse {
+        background: var(--nav-bg);
+        border-radius: 1rem;
+        margin-top: 1rem;
+        padding: 1rem;
+    }
+    
+    .navbar-nav {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    .nav-item {
+        width: 100%;
+    }
+    
+    .nav-link {
+        justify-content: flex-start;
+        padding: 1rem 1.5rem;
+    }
+}
+
+/* === MEJORAS DE USABILIDAD TÁCTIL === */
+@media (max-width: 768px) {
+    /* Aumentar áreas táctiles */
+    .nav-link,
+    th,
+    td {
+        min-height: 44px;
+        display: flex;
+        align-items: center;
+    }
+    
+    /* Mejorar contraste en móvil */
+    .p-intro,
+    .p-inicio,
+    .p2,
+    .p3,
+    .p4,
+    .p5 {
+        background-color: rgba(26, 26, 46, 0.95);
+    }
+}
+
+
+

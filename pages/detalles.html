@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalles de Asesinos en Serie</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!--Bootstrap-->
+    <link href="https://fonts.googleapis.com/css2?family=Limelight&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Aladin&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Gloria+Hallelujah&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Henny+Penny&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles/style.css"><!--Estilos CSS-->
+</head>
+<body>
+    <header>
+        <h1 class="titulo-web4">Perfiles Criminales Detallados</h1>
+    </header>
+    
+    <!--Menu de navegacion-->
+    <header class="nav-bg contenedor-nav">
+        <nav class="navbar navbar-expand-lg bg-body-tertiary navegacion">
+            <div class="container-fluid">
+                <a class="navbar-brand nav-link disabled" href="#">Archivos criminales</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+
+                            <a class="nav-link" aria-current="page" href="../index.html">
+                                <svg class="icon-nav" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round"
+                                    class="icon icon-tabler icons-tabler-outline icon-tabler-home">
+                                    <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                    <path d="M5 12l-2 0l9 -9l9 9l-2 0" />
+                                    <path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7" />
+                                    <path d="M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6" />
+                                </svg>Inicio</a>
+
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./lista-asesinos.html">
+                                <svg class="icon-nav" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                    viewBox="0 0 24 24" fill="currentColor"
+                                    class="icon icon-tabler icons-tabler-filled icon-tabler-clipboard-data">
+                                    <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                    <path
+                                        d="M17.997 4.17a3 3 0 0 1 2.003 2.83v12a3 3 0 0 1 -3 3h-10a3 3 0 0 1 -3 -3v-12a3 3 0 0 1 2.003 -2.83a4 4 0 0 0 3.997 3.83h4a4 4 0 0 0 3.98 -3.597zm-8.997 7.83a1 1 0 0 0 -1 1v4a1 1 0 0 0 2 0v-4a1 1 0 0 0 -1 -1m3 3a1 1 0 0 0 -1 1v1a1 1 0 0 0 1 1l.117 -.007a1 1 0 0 0 .883 -.993v-1a1 1 0 0 0 -1 -1m3 -1a1 1 0 0 0 -1 1v2a1 1 0 0 0 2 0v-2a1 1 0 0 0 -1 -1m-1 -12a2 2 0 1 1 0 4h-4a2 2 0 1 1 0 -4z" />
+                                </svg>Lista de Asesinos</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="./comparacion.html">
+                                <svg class="icon-nav" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round"
+                                    class="icon icon-tabler icons-tabler-outline icon-tabler-scale">
+                                    <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                    <path d="M7 20l10 0" />
+                                    <path d="M6 6l6 -1l6 1" />
+                                    <path d="M12 3l0 17" />
+                                    <path d="M9 12l-3 -6l-3 6a3 3 0 0 0 6 0" />
+                                    <path d="M21 12l-3 -6l-3 6a3 3 0 0 0 6 0" />
+                                </svg>Comparacion de Asesinos</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">
+                                <svg class="icon-nav" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                    viewBox="0 0 24 24" fill="currentColor"
+                                    class="icon icon-tabler icons-tabler-filled icon-tabler-file-description">
+                                    <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                    <path
+                                        d="M12 2l.117 .007a1 1 0 0 1 .876 .876l.007 .117v4l.005 .15a2 2 0 0 0 1.838 1.844l.157 .006h4l.117 .007a1 1 0 0 1 .876 .876l.007 .117v9a3 3 0 0 1 -2.824 2.995l-.176 .005h-10a3 3 0 0 1 -2.995 -2.824l-.005 -.176v-14a3 3 0 0 1 2.824 -2.995l.176 -.005zm3 14h-6a1 1 0 0 0 0 2h6a1 1 0 0 0 0 -2m0 -4h-6a1 1 0 0 0 0 2h6a1 1 0 0 0 0 -2" />
+                                    <path d="M19 7h-4l-.001 -4.001z" />
+                                </svg>Detalles de Asesinos</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="./sobre-web.html">
+                                <svg class="icon-nav" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round"
+                                    class="icon icon-tabler icons-tabler-outline icon-tabler-world-www">
+                                    <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                    <path d="M19.5 7a9 9 0 0 0 -7.5 -4a8.991 8.991 0 0 0 -7.484 4" />
+                                    <path d="M11.5 3a16.989 16.989 0 0 0 -1.826 4" />
+                                    <path d="M12.5 3a16.989 16.989 0 0 1 1.828 4" />
+                                    <path d="M19.5 17a9 9 0 0 1 -7.5 4a8.991 8.991 0 0 1 -7.484 -4" />
+                                    <path d="M11.5 21a16.989 16.989 0 0 1 -1.826 -4" />
+                                    <path d="M12.5 21a16.989 16.989 0 0 0 1.828 -4" />
+                                    <path d="M2 10l1 4l1.5 -4l1.5 4l1 -4" />
+                                    <path d="M17 10l1 4l1.5 -4l1.5 4l1 -4" />
+                                    <path d="M9.5 10l1 4l1.5 -4l1.5 4l1 -4" />
+                                </svg>Sobre la Web</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="bundy-container">
+            <h2 class="subtitulo grid-titulo-bundy">Ted Bundy <span class="apodo">"El Encantador"</span></h2>
+
+            <div class="contenedor-img-bundy">
+                <img src="../images/6STK3SCRU7HWZY2LVK3EPEYRTU.avif" alt="Ted Bundy" class="imagen-detalles" width="500"
+                    height="400">
+                <p class="descripcion-img">Theodore Robert Bundy-25 de Junio de 1979</p>
+            </div>
+
+            <p class="p4"> Theodore Robert Bundy nació en 1946 en Burlington, Vermont. Creció creyendo que sus
+                abuelos
+                eran sus padres y que su madre era su hermana, un engaño que descubrió durante su adolescencia
+                y que marcó profundamente su desarrollo psicológico. Estudió psicología en la Universidad de
+                Washington, donde mostró un interés temprano en la política y trabajó para el Partido Republicano.
+                Externamente, Bundy proyectaba la imagen del joven americano perfecto: atractivo, inteligente,
+                carismático y con un futuro prometedor. Esta fachada ocultaba a un depredador sexual en desarrollo
+                que comenzaría su reinado de terror en 1974.</p>
+            <h3 class="subtitulo-grid">Patron Criminal</h3>
+            <p class="p4-grid">Bundy operó en múltiples estados entre 1974 y 1978, asesinando al menos a 30 mujeres
+                jóvenes.
+                Su modus operandi era sofisticado y evolucionó con el tiempo. Inicialmente usaba engaños
+                elaborados: se hacía pasar por hombre discapacitado con muletas o yesos para generar lástima
+                y pedir ayuda a sus víctimas. Posteriormente adoptó la táctica de hacerse pasar por oficial
+                de policía. Acechaba en campus universitarios, parques y centros comerciales, seleccionando
+                mujeres que encajaban en su "tipo ideal": jóvenes atractivas, de cabello largo partido en el
+                centro, generalmente estudiantes universitarias.
+                Una vez que lograba atraerlas a su Volkswagen Escarabajo, las golpeaba brutalmente con una
+                barra de hierro o las estrangulaba. Sus crímenes mostraban un claro patrón de escalada:
+                comenzó con asaltos sexuales que progresaron a homicidios y eventualmente incluyeron
+                necrofilia y mutilación post-mortem. El caso del Chi Omega sorority house en 1978, donde
+                atacó brutalmente a cuatro estudiantes en una sola noche, marcó el punto más violento de
+                su carrera criminal.</p>
+
+        </section>
+
+        <section class="gein-container">
+            <h2 class="subtitulo grid-titulo-gein">Ed Gein <span class="apodo">"El Carnicero de Plainfield"</span></h2>
+            <div class="contenedor-img-gein">
+                <img src="../images/edward-theodore-ed-gein-1906-1984-murderer-grave-440nw-10278111a.jpg" alt="Ed Gein"
+                    class="imagen-detalles" width="340" height="400">
+                <p class="descripcion-img">Edward Theodore Gein - 21 de Noviembre de 1957</p>
+            </div>
+            <p class="p4">Edward Theodore Gein nació en 1906 en La Crosse, Wisconsin. Creció en una granja aislada
+                bajo el dominio de su madre Augusta, una mujer religiosa fanática que enseñaba a sus hijos
+                que todas las mujeres excepto ella eran prostitutas y pecadoras. Tras la muerte de su padre
+                y hermano, Gein vivió solo con su madre en una relación simbiótica y patológica. Cuando
+                Augusta murió en 1945, Gein quedó completamente solo y su salud mental se deterioró rápidamente.
+                Comenzó a profanar tumbas en cementerios locales, desarrollando obsesiones necrofílicas que
+                eventualmente escalarían a asesinato.</p>
+            <h3 class="subtitulo-grid">Patron Criminal</h3>
+            <p class="p4-grid">A diferencia de otros asesinos seriales, Gein solo fue convicto por dos asesinatos, pero
+                su verdadero horror residía en sus actividades de profanación y mutilación. Entre 1947 y
+                1957, profanó al menos 40 tumbas de mujeres recién enterradas, siempre seleccionando
+                cuerpos que se parecían a su madre. En 1954 asesinó a Mary Hogan, dueña de un bar local,
+                y en 1957 a Bernice Worden, una tendera a la que disparó con una escopeta.
+
+                Cuando la policía allanó su granja en 1957, descubrieron una casa de horror sin precedentes.
+                Encontraron máscaras faciales hechas de piel humana, un chaleco de pechos humanos, tazones
+                hechos de cráneos, muebles tapizados con piel humana, y varios órganos preservados en frascos.
+                Gein admitió que se vestía con la piel de sus víctimas para "convertirse en su madre". Su caso
+                inspiró personajes de películas como "Psycho", "The Texas Chainsaw Massacre" y "The Silence
+                of the Lambs".</p>
+        </section>
+
+        <section class="dahmer-container">
+            <h2 class="subtitulo grid-titulo-dahmer">Jeffrey Dahmer <span class="apodo">"El Carnicero de
+                    Milwaukee"</span></h2>
+            <div class="contenedor-img-dahmer">
+                <img src="../images/Jeffrey-Dahmer-attorneys-hearing-Milwaukee-Wisconsin-August-22-1991.webp"
+                    alt="Jeffrey Dahmer" class="imagen-detalles" width="500" height="400">
+                <p class="descripcion-img">Jeffrey Lionel Dahmer - 22 de Julio de 1991</p>
+            </div>
+            <p class="p4">Jeffrey Lionel Dahmer nació en 1960 en Milwaukee, Wisconsin. Desde niño mostró comportamientos
+                perturbadores: coleccionaba animales muertos y practicaba la disección. Sus padres tuvieron
+                un matrimonio conflictivo que terminó en divorcio cuando él era adolescente, dejándolo solo
+                en la casa familiar. Dahmer desarrolló problemas con el alcohol desde temprana edad y mostró
+                tendencias homosexuales que conflictuaban con su educación conservadora. Después de ser
+                dado de baja del ejército por alcoholismo, regresó a Milwaukee donde comenzaría su carrera
+                criminal en serio.</p>
+
+            <h3 class="subtitulo-grid">Patron Criminal</h3>
+            <p class="p4-grid">Dahmer operó entre 1978 y 1991, asesinando a 17 hombres y niños. Su modus operandi era
+                sistemático y ritualístico: frecuentaba bares gay y centros comerciales para encontrar
+                víctimas, a quienes invitaba a su apartamento con ofertas de dinero por sesiones de fotos
+                o sexo. Una vez allí, les ofrecía bebidas mezcladas con drogas sedantes. Cuando estaban
+                inconscientes, los estrangulaba o les inyectaba ácido clorhídrico en el cerebro en un
+                macabro intento de crear "zombies sexuales" que nunca lo abandonarían.
+                Sus crímenes incluían necrofilia, canibalismo y la preservación sistemática de partes
+                del cuerpo. Mantenía cabezas y órganos en su refrigerador, y creó un "altar" con cráneos
+                pintados. Practicaba la disección con precisión casi quirúrgica y intentó disolver cuerpos
+                en ácido. Su arresto en 1991 ocurrió cuando una víctima potencial escapó esposada y alertó
+                a la policía, quienes descubrieron el horror en su apartamento: fotos polaroid de cuerpos
+                desmembrados, un barril con restos humanos en descomposición y el famoso refrigerador lleno
+                de evidencias de canibalismo.</p>
+        </section>
+
+        <section class="gacy-container">
+            <h2 class="subtitulo grid-titulo-gacy">John Wayne Gacy <span class="apodo">"El Payaso Asesino"</span></h2>
+            <div class="contenedor-img-gacy">
+                <img src="../images/John_Wayne_Gacy_1978_mugshot.jpg"
+                    alt="John Wayne Gacy" class="imagen-detalles" width="350" height="400">
+                <p class="descripcion-img">John Wayne Gacy - 6 de Febrero de 1990</p>
+            </div>
+            <p class="p4">John Wayne Gacy nació en 1942 en Chicago, Illinois. Tuvo una infancia difícil con un padre
+                alcohólico y abusivo que constantemente lo menospreciaba. A pesar de esto, Gacy se convirtió
+                en un empresario exitoso, dueño de una compañía de construcción y activo en política local
+                del Partido Demócrata. Era conocido en su comunidad como un ciudadano modelo que organizaba
+                fiestas de barrio y se vestía como "Pogo el Payaso" para entretener niños en hospitales.
+                Esta respetable fachada ocultaba a un depredador sexual que ya había sido convicto por
+                agresión sexual a adolescentes en Iowa antes de trasladarse a Illinois.</p>
+
+            <h3 class="subtitulo-grid">Patron Criminal</h3>
+            <p class="p4-grid">Entre 1972 y 1978, Gacy asesinó al menos a 33 jóvenes y hombres, convirtiéndose en uno de
+                los asesinos seriales más prolíficos de Estados Unidos. Operaba desde su casa en los suburbios
+                de Chicago, donde atraía a sus víctimas con ofertas de trabajo en su compañía de construcción
+                o con pagos por sexo. Una vez en su casa, los drogaba y luego aplicaba lo que llamaba la
+                "técnica del lazo": los estrangulaba con una soga mientras los violaba, un método que
+                describía como darles "el último orgasmo".
+                Gacy enterró 26 de sus víctimas en el espacio angosto debajo de su casa y arrojó otras
+                cinco a un río cercano. Cuando la policía investigó la desaparición de Robert Piest en 1978,
+                descubrieron el horror bajo la casa de Gacy. Durante su juicio, Gacy mantuvo que era inocente
+                y que otros cometieron los crímenes en su casa mientras él estaba ausente. Fue sentenciado
+                a muerte y ejecutado por inyección letal en 1994. Sus últimas palabras fueron: "Kiss my ass".</p>
+        </section>
+
+        <section class="jack-container">
+            <h2 class="subtitulo grid-titulo-jack">Jack el Destripador <span class="apodo">"El Destripador de
+                    Whitechapel"</span></h2>
+            <div class="contenedor-img-jack">
+                <img src="../images/55.jpg" alt="Jack el Destripador" class="imagen-detalles" width="600" height="400">
+                <p class="descripcion-img">Jack el Destripador - 1888</p>
+            </div>
+            <p class="p4">La identidad de Jack el Destripador sigue siendo uno de los mayores misterios sin resolver
+                en la historia del crimen. Operó en el distrito pobre de Whitechapel, Londres, durante el
+                otoño de 1888. Las teorías sobre su identidad incluyen desde médicos y aristócratas hasta
+                carniceros y inmigrantes polacos. El nombre "Jack el Destripador" proviene de una carta
+                enviada a la policía que muchos creen fue escrita por el propio asesino. El caso ocurrió
+                en la época victoriana, cuando Whitechapel estaba superpoblada con inmigrantes judíos
+                pobres y prostitutas, creando el ambiente perfecto para que un asesino operara con
+                relativa impunidad.</p>
+
+            <h3 class="subtitulo-grid">Patron Criminal</h3>
+            <p class="p4-grid"> Jack el Destripador es asociado con cinco víctimas canónicas, todas prostitutas de
+                mediana
+                edad: Mary Ann Nichols, Annie Chapman, Elizabeth Stride, Catherine Eddowes y Mary Jane Kelly.
+                Sus ataques ocurrían en las primeras horas de la madrugada en callejones y patios traseros.
+                El modus operandi era consistente: degollaba a sus víctimas con precisión quirúrgica,
+                cortándoles la garganta de oreja a oreja. Luego procedía a mutilar los cuerpos, extrayendo
+                órganos internos con un conocimiento anatómico que sugería entrenamiento médico o experiencia
+                en carnicería.
+                El caso de Mary Jane Kelly fue particularmente brutal - el asesino tuvo tiempo de realizar
+                mutilaciones extensivas en la privacidad de su habitación. El Destripador enviaba cartas
+                burlonas a la policía y a periódicos, firmando algunas como "From Hell" (Desde el Infierno).
+                Su capacidad para evadir captura en una era sin tecnología forense moderna, combinada con
+                la naturaleza grotesca de sus crímenes, capturó la imaginación pública y creó el arquetipo
+                del asesino serial moderno. Los crímenes cesaron abruptamente en noviembre de 1888, dejando
+                el misterio sin resolver para siempre.</p>
+        </section>
+    </main>
+
+<!--Pie de pagina-->
+    <footer>
+
+        <p class="footer">&copy; 2025 Analisis de Asesinos en Serie. Todos los derechos Reservados</p>
+        <p class="footer"> Este sitio web tiene fines educativos e informativos.</p>
+
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+</body>
+</html>

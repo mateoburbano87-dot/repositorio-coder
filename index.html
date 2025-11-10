@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto Coder</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!--Bootstrap-->
+    <link href="https://fonts.googleapis.com/css2?family=Limelight&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Aladin&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Gloria+Hallelujah&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Henny+Penny&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles/style.css"><!--Estilos CSS-->
+
+</head>
+
+<body>
+
+    <header>
+        <h1 class="titulo-web">Mentes Criminales: 5 Asesinos que Conmocionaron al Mundo</h1>
+    </header>
+
+    <!--Menu de navegacion-->
+    <header class="nav-bg contenedor-nav">
+        <nav class="navbar navbar-expand-lg bg-body-tertiary navegacion">
+            <div class="container-fluid">
+                <a class="navbar-brand nav-link disabled" href="#">Archivos criminales</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+
+                            <a class="nav-link" aria-current="page" href="#">
+                                <svg class="icon-nav" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round"
+                                    class="icon icon-tabler icons-tabler-outline icon-tabler-home">
+                                    <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                    <path d="M5 12l-2 0l9 -9l9 9l-2 0" />
+                                    <path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7" />
+                                    <path d="M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6" />
+                                </svg>Inicio</a>
+
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./pages/lista-asesinos.html">
+                                <svg class="icon-nav" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                    viewBox="0 0 24 24" fill="currentColor"
+                                    class="icon icon-tabler icons-tabler-filled icon-tabler-clipboard-data">
+                                    <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                    <path
+                                        d="M17.997 4.17a3 3 0 0 1 2.003 2.83v12a3 3 0 0 1 -3 3h-10a3 3 0 0 1 -3 -3v-12a3 3 0 0 1 2.003 -2.83a4 4 0 0 0 3.997 3.83h4a4 4 0 0 0 3.98 -3.597zm-8.997 7.83a1 1 0 0 0 -1 1v4a1 1 0 0 0 2 0v-4a1 1 0 0 0 -1 -1m3 3a1 1 0 0 0 -1 1v1a1 1 0 0 0 1 1l.117 -.007a1 1 0 0 0 .883 -.993v-1a1 1 0 0 0 -1 -1m3 -1a1 1 0 0 0 -1 1v2a1 1 0 0 0 2 0v-2a1 1 0 0 0 -1 -1m-1 -12a2 2 0 1 1 0 4h-4a2 2 0 1 1 0 -4z" />
+                                </svg>Lista de Asesinos</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="./pages/comparacion.html">
+                                <svg class="icon-nav" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round"
+                                    class="icon icon-tabler icons-tabler-outline icon-tabler-scale">
+                                    <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                    <path d="M7 20l10 0" />
+                                    <path d="M6 6l6 -1l6 1" />
+                                    <path d="M12 3l0 17" />
+                                    <path d="M9 12l-3 -6l-3 6a3 3 0 0 0 6 0" />
+                                    <path d="M21 12l-3 -6l-3 6a3 3 0 0 0 6 0" />
+                                </svg>Comparacion de Asesinos</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="./pages/detalles.html">
+                                <svg class="icon-nav" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                    viewBox="0 0 24 24" fill="currentColor"
+                                    class="icon icon-tabler icons-tabler-filled icon-tabler-file-description">
+                                    <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                    <path
+                                        d="M12 2l.117 .007a1 1 0 0 1 .876 .876l.007 .117v4l.005 .15a2 2 0 0 0 1.838 1.844l.157 .006h4l.117 .007a1 1 0 0 1 .876 .876l.007 .117v9a3 3 0 0 1 -2.824 2.995l-.176 .005h-10a3 3 0 0 1 -2.995 -2.824l-.005 -.176v-14a3 3 0 0 1 2.824 -2.995l.176 -.005zm3 14h-6a1 1 0 0 0 0 2h6a1 1 0 0 0 0 -2m0 -4h-6a1 1 0 0 0 0 2h6a1 1 0 0 0 0 -2" />
+                                    <path d="M19 7h-4l-.001 -4.001z" />
+                                </svg>Detalles de Asesinos</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="./pages/sobre-web.html">
+                                <svg class="icon-nav" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round"
+                                    class="icon icon-tabler icons-tabler-outline icon-tabler-world-www">
+                                    <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                    <path d="M19.5 7a9 9 0 0 0 -7.5 -4a8.991 8.991 0 0 0 -7.484 4" />
+                                    <path d="M11.5 3a16.989 16.989 0 0 0 -1.826 4" />
+                                    <path d="M12.5 3a16.989 16.989 0 0 1 1.828 4" />
+                                    <path d="M19.5 17a9 9 0 0 1 -7.5 4a8.991 8.991 0 0 1 -7.484 -4" />
+                                    <path d="M11.5 21a16.989 16.989 0 0 1 -1.826 -4" />
+                                    <path d="M12.5 21a16.989 16.989 0 0 0 1.828 -4" />
+                                    <path d="M2 10l1 4l1.5 -4l1.5 4l1 -4" />
+                                    <path d="M17 10l1 4l1.5 -4l1.5 4l1 -4" />
+                                    <path d="M9.5 10l1 4l1.5 -4l1.5 4l1 -4" />
+                                </svg>Sobre la Web</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!--Contenido principal-->
+
+    <main>
+
+        <section>
+            <p class="p-intro">En este sitio web encontraras informacion sobre 5 de los asesinos en serie mas conocidos
+                en
+                el mundo, donde
+                analizaremos diferentes detalles sobre sus crimenes, sus vidas, sus motivaciones y los aspectos
+                psicologicos
+                que los llevaron a cometer tales atrocidades, tambien veremos una comparacion entre ellos y los metodos
+                que
+                usaban para cometer sus victimas</p>
+        </section>
+
+        <section class="introduccion-container">
+            <div class="grid-introduccion">
+                <h2 class="subtitulo-home">Cinco Rostros del Mal: Un Viaje a la Mente Criminal</h2>
+                <div class="contenido-textual">
+                    <p class="p-inicio"> Detrás de cada asesino en serie yace una historia compleja de trauma,
+                        psicopatología y
+                        circunstancias únicas. Este sitio web ofrece una mirada comprehensiva a cinco de los casos más
+                        estudiados en la historia del crimen serial, desglosando no solo sus atrocidades, sino también
+                        el
+                        contexto que moldeó sus destinos.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="caracteristicas-container">
+                <h2 class="titulo-caracteristica">Características Principales</h2>
+            <div class="grid-caracteristicas">
+                <article class="grid-perfil">
+                        <h3 class="subtitulo-caracteristica">
+                            <svg class="icon-sub" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
+                            width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                            <path d="M15.5 13a3.5 3.5 0 0 0 -3.5 3.5v1a3.5 3.5 0 0 0 7 0v-1.8" />
+                            <path d="M8.5 13a3.5 3.5 0 0 1 3.5 3.5v1a3.5 3.5 0 0 1 -7 0v-1.8" />
+                            <path d="M17.5 16a3.5 3.5 0 0 0 0 -7h-.5" />
+                            <path d="M19 9.3v-2.8a3.5 3.5 0 0 0 -7 0" />
+                            <path d="M6.5 16a3.5 3.5 0 0 1 0 -7h.5" />
+                            <path d="M5 9.3v-2.8a3.5 3.5 0 0 1 7 0v10" />
+                        </svg>Perfil Psicológico</h3>
+                    <div class="contenido-caracteristica">
+                        <p class="p-grid">Los asesinos en serie comparten patrones psicológicos distintivos que los diferencian de
+                            otros criminales. La mayoría presenta trastornos de personalidad antisocial, caracterizados
+                            por una profunda falta de empatía, remordimiento y capacidad para establecer conexiones
+                            emocionales genuinas.</p>
+                    </div>
+                </article>
+
+                <article class="grid-metodos">
+                    <header class="cabecera-caracteristica">
+                        <h3 class="subtitulo-caracteristica">
+                             <svg class="icon-sub" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
+                            width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                            <path d="M3 19l15 -15l3 3l-6 6l2 2a14 14 0 0 1 -14 4" />
+                        </svg>Métodos de Operación</h3>
+                    </header>
+                    <div class="contenido-caracteristica">
+                        <p class="p-grid">Los asesinos en serie desarrollan métodos de operación distintivos que reflejan su psicología
+                            y nivel de organización. El modus operandi (MO) comprende las técnicas específicas que
+                            emplean para cometer sus crímenes.</p>
+                        <p class="p-grid">Mientras que algunos operan con precisión metódica, otros actúan de manera impulsiva y
+                            oportunista. Las tácticas comunes incluyen el uso de engaños elaborados para ganar la
+                            confianza de sus objetivos.</p>
+                    </div>
+                </article>
+
+                <article class="grid-seleccion">
+                    <header class="cabecera-caracteristica">
+                        <h3 class="subtitulo-caracteristica">
+                            <svg class="icon-sub" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
+                            width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                            <path
+                                d="M14 3.072a8 8 0 0 1 2.32 11.834l5.387 5.387a1 1 0 0 1 -1.414 1.414l-5.388 -5.387a8 8 0 0 1 -12.905 -6.32l.005 -.285a8 8 0 0 1 11.995 -6.643m-5.293 4.22a1 1 0 0 0 -1.414 1.415l1.292 1.293l-1.292 1.293a1 1 0 0 0 1.414 1.414l1.293 -1.292l1.293 1.292a1 1 0 0 0 1.414 -1.414l-1.292 -1.293l1.292 -1.293a1 1 0 1 0 -1.414 -1.414l-1.293 1.292z" />
+                        </svg>Selección de Víctimas</h3>
+                    </header>
+                    <div class="contenido-caracteristica">
+                        <p class="p-grid">La selección de víctimas en asesinos seriales opera como un espejo psicológico que refleja
+                            sus traumas, fobias y obsesiones más profundas. Cada víctima representa simbólicamente algo
+                            específico para el asesino.</p>
+                        <p class="p-grid">Los investigadores identifican patrones donde ciertos rasgos físicos, edades, ocupaciones o
+                            comportamientos activan lo que denominan "disparadores de victimización". Esta selección no
+                            es meramente práctica sino profundamente psicológica.</p>
+                    </div>
+                </article>
+
+                <article class="grid-motivaciones">
+                    <header class="cabecera-caracteristica">
+                        <h3 class="subtitulo-caracteristica">
+                             <svg class="icon-sub" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
+                            width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                            <path d="M8 11v-3.5a1.5 1.5 0 0 1 3 0v2.5" />
+                            <path d="M11 9.5v-3a1.5 1.5 0 0 1 3 0v3.5" />
+                            <path d="M14 7.5a1.5 1.5 0 0 1 3 0v2.5" />
+                            <path
+                                d="M17 9.5a1.5 1.5 0 0 1 3 0v4.5a6 6 0 0 1 -6 6h-2h.208a6 6 0 0 1 -5.012 -2.7l-.196 -.3c-.312 -.479 -1.407 -2.388 -3.286 -5.728a1.5 1.5 0 0 1 .536 -2.022a1.867 1.867 0 0 1 2.28 .28l1.47 1.47" />
+                        </svg>Las Motivaciones</h3>
+                    </header>
+                    <div class="contenido-caracteristica">
+                        <p class="p-grid">Las motivaciones que impulsan a los asesinos en serie representan un complejo entramado
+                            psicológico donde convergen trastornos de personalidad, traumas infantiles no resueltos y
+                            distorsiones cognitivas profundas.</p>
+                        <p class="p-grid">Lejos de ser actos aleatorios de locura, estos crímenes suelen responder a patrones
+                            psicológicos específicos que incluyen la búsqueda patológica de poder y control, y la
+                            externalización de rabias internalizadas desde la infancia.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!--Pie de pagina-->
+    <footer>
+
+        <p class="footer">&copy; 2025 Analisis de Asesinos en Serie. Todos los derechos Reservados</p>
+        <p class="footer"> Este sitio web tiene fines educativos e informativos.</p>
+
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
